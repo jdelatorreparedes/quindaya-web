@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { base, marca } from '../data/marca';
+---
+<Base titulo="Contacto | Quindaya" descripcion="Escríbenos a info@quindaya.com si quieres información sobre Quindaya y sus cafés." activo="contacto">
+  <section class="foto"><img src={`${base}img/cafe-junto-al-mar.webp`} width="1920" height="670" alt="Bolsas de café Quindaya y una taza sobre las rocas, junto al mar" /></section>
+  <section class="contacto ancho">
+    <h1 class="titulo">Envíanos tu consulta</h1>
+    <p>Quindaya ya no tiene tienda online. Si te interesa un café, tienes un negocio o quieres saber más de la marca, escríbenos y te responderemos lo antes posible.</p>
+    <a class="direccion" href={`mailto:${marca.correo}?subject=${encodeURIComponent('Consulta sobre el café Quindaya')}`}>{marca.correo}</a>
+    <p>También estamos en <a href={marca.facebook}>Facebook</a>.</p>
+  </section>
+</Base>

@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { base } from '../data/marca';
+---
+<Base titulo="Página no encontrada | Quindaya" descripcion="Esta página ya no existe." indexar={false}>
+  <section class="contacto ancho">
+    <h1 class="titulo">Esta página ya no existe</h1>
+    <p>Puede que el enlace sea de nuestra antigua tienda. La colección de cafés está en la página de inicio.</p>
+    <p><a class="boton" href={base + '#origenes'}>Ver los orígenes</a></p>
+  </section>
+</Base>

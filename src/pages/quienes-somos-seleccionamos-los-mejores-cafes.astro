@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import Correo from '../components/Correo.astro';
+import { base } from '../data/marca';
+---
+<Base titulo="Quiénes somos | Quindaya" descripcion="Una marca de café de especialidad que selecciona cafés de pequeños caficultores, con respeto por el planeta y por quien los cultiva." activo="nosotros">
+  <section class="foto"><img src={`${base}img/bolsas-atardecer.webp`} width="1920" height="670" alt="Dos bolsas de café Quindaya y dos tazas sobre una barandilla de madera, con el campo al atardecer" /></section>
+  <section class="dos ancho">
+    <div>
+      <h1 class="titulo">Seleccionamos los mejores cafés</h1>
+      <p>Elegimos cada café con un compromiso firme con el medio ambiente. Creemos que cada acción debe tener un impacto positivo, tanto en el planeta como en las comunidades que forman parte de la cadena de valor.</p>
+      <p>De la selección a la distribución, buscamos métodos responsables que reduzcan la huella de carbono y eviten el uso excesivo de recursos naturales.</p>
+    </div>
+    <img src={`${base}img/tueste-y-bolsa.webp`} width="793" height="687" alt="Tueste de café en una tostadora y una bolsa de Quindaya junto a una ventana" />
+  </section>
+  <section class="banda">
+    <div class="dos ancho">
+      <img src={`${base}img/cerezas-de-cafe.webp`} width="813" height="505" loading="lazy" alt="Unas manos llenas de cerezas de café recién recolectadas" />
+      <div>
+        <h2 class="titulo">Trato comercial justo con el pequeño caficultor y su familia</h2>
+        <p>Los pequeños caficultores y sus familias son esenciales para producir café de alta calidad. Un precio justo por su trabajo les permite cubrir los costes y mejorar su calidad de vida.</p>
+        <p>Apoyarlos ayuda a preservar sus tradiciones y a dar continuidad a sus negocios familiares. Así se consigue un café excepcional y se mejora la vida de quienes lo cultivan.</p>
+      </div>
+    </div>
+  </section>
+  <Correo titulo="¿Hablamos?" />
+</Base>

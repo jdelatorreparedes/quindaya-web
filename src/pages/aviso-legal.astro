@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { marca } from '../data/marca';
+---
+<Base titulo="Aviso legal | Quindaya" descripcion="Titular y condiciones de uso de quindaya.com." indexar={false}>
+  <section class="legal ancho">
+    <h1 class="titulo">Aviso legal</h1>
+    <h2>Titular</h2>
+    <p>quindaya.com es una web informativa, sin actividad comercial. Estos son los datos de su titular:</p>
+    <ul>
+      <li>Titular: {marca.titular}</li>
+      <li>Correo electrónico: <a href={`mailto:${marca.correo}`}>{marca.correo}</a></li>
+    </ul>
+    <h2>Finalidad</h2>
+    <p>Esta web es informativa: presenta la marca Quindaya y sus cafés. No es una tienda. No se pueden hacer pedidos ni pagos, y la información sobre los cafés no constituye una oferta de venta ni garantiza que estén disponibles.</p>
+    <h2>Propiedad intelectual</h2>
+    <p>La marca, el logotipo, los textos y las fotografías están protegidos. No se pueden reproducir con fines comerciales sin permiso.</p>
+    <h2>Enlaces</h2>
+    <p>Si la web enlaza a páginas de terceros, el titular no responde de sus contenidos.</p>
+  </section>
+</Base>

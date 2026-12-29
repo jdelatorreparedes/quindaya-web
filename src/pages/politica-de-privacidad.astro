@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { marca } from '../data/marca';
+---
+<Base titulo="Política de privacidad | Quindaya" descripcion="Cómo trata quindaya.com los datos personales." indexar={false}>
+  <section class="legal ancho">
+    <h1 class="titulo">Política de privacidad</h1>
+    <h2>Responsable</h2>
+    <p>{marca.titular}. Correo: <a href={`mailto:${marca.correo}`}>{marca.correo}</a>.</p>
+    <h2>Qué datos tratamos y para qué</h2>
+    <p>Esta web no tiene formularios, cuentas de usuario ni herramientas de analítica o publicidad. Solo tratamos los datos que nos envías por correo electrónico, y únicamente para responderte. La base legal es tu consentimiento al escribirnos.</p>
+    <h2>Cuánto tiempo los guardamos</h2>
+    <p>El necesario para atender tu consulta y, después, durante los plazos que exija la ley.</p>
+    <h2>A quién se comunican</h2>
+    <p>No cedemos tus datos a terceros, salvo obligación legal. Nuestros proveedores de alojamiento y de correo pueden tratarlos para prestar su servicio. La web está alojada en GitHub Pages, que puede registrar la dirección IP de los visitantes por motivos de seguridad.</p>
+    <h2>Tus derechos</h2>
+    <p>Puedes pedir el acceso, la rectificación, la supresión, la limitación, la portabilidad o la oposición al tratamiento de tus datos escribiendo a {marca.correo}. También puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
+    <h2>Cookies</h2>
+    <p>Esta web no usa cookies.</p>
+  </section>
+</Base>

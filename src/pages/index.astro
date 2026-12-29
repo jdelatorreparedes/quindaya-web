@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import Correo from '../components/Correo.astro';
+import cafes from '../data/cafes.json';
+import { base } from '../data/marca';
+const portada = ['kenia', 'brasil', 'etiopia', 'mexico', 'peru'].map((id) => cafes.find((c) => c.id === id));
+const continentes = ['América', 'África', 'Asia'];
+---
+<Base titulo="Quindaya, café de especialidad" descripcion="Quindaya es una marca de café de especialidad con orígenes de América, África y Asia. Descubre la colección y escríbenos a info@quindaya.com." activo="origenes">
+  <section class="portada">
+    <h1>Sabor que cruza fronteras</h1>
+    <p>Café de especialidad de catorce países, cada uno con su paisaje, su color y sus notas de cata.</p>
+    <div class="fila">
+      {portada.map((c) => (
+        <a href={`${base}cafe-de-especialidad/${c.slug}/`} aria-label={`Café de ${c.pais}`}>
+          <img src={`${base}img/${c.id}.webp`} width="800" height="800" alt={`Bolsa de café Quindaya de ${c.pais}`} />
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section id="origenes" class="origenes ancho">
+    <h2 class="titulo">Nuestros orígenes</h2>
+    <div class="mapa">
+    {continentes.map((k) => (
+      <div class={`continente ${k === 'América' ? 'america' : ''}`}>
+        <h3>{k}</h3>
+        <ul>
+          {cafes.filter((c) => c.continente === k).map((c) => (
+            <li>
+              <a href={`${base}cafe-de-especialidad/${c.slug}/`}>
+                <img src={`${base}img/${c.id}-400.webp`} width="400" height="400" loading="lazy" alt="" />
+                <strong>{c.pais}</strong>
+                <span class="lugar">{c.nombre}</span>
+                <span class="notas">{c.notas}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+    </div>
+  </section>
+
+  <section class="foto">
+    <img src={`${base}img/bolsas-atardecer.webp`} width="1920" height="670" loading="lazy" alt="Dos bolsas de café Quindaya y dos tazas sobre una barandilla de madera, con el campo al atardecer" />
+  </section>
+
+  <section class="principios ancho">
+    <div><h2>Café fresco de temporada</h2><p>Pocos kilos, comprados a pequeños caficultores.</p></div>
+    <div><h2>Recién tostado</h2><p>En pequeñas cantidades, para preservar todo el aroma y el sabor.</p></div>
+    <div><h2>Trato justo</h2><p>Para el caficultor, para su familia y para el planeta.</p></div>
+  </section>
+
+  <Correo />
+</Base>
