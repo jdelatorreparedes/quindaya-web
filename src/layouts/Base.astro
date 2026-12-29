@@ -1,0 +1,69 @@
+---
+import '../styles/global.css';
+import { marca, base } from '../data/marca';
+const { titulo, descripcion, activo = '', imagen = 'img/compartir.jpg', indexar = true } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site);
+const menu = [
+  ['Orígenes', '#origenes', 'origenes'],
+  ['Nosotros', 'quienes-somos-seleccionamos-los-mejores-cafes/', 'nosotros'],
+  ['Contacto', 'contacto/', 'contacto'],
+];
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    {!indexar && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={url} />
+    <link rel="icon" type="image/png" href={base + 'img/simbolo.png'} />
+    <link rel="preload" href={base + 'fonts/Formera-Regular.woff2'} as="font" type="font/woff2" crossorigin />
+    <meta name="theme-color" content="#084532" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={new URL(base + imagen, Astro.site)} />
+    <style is:inline set:html={`
+      @font-face{font-family:Formera;src:url(${base}fonts/Formera-Regular.woff2) format('woff2');font-display:swap;unicode-range:U+0-BE,U+C0-FFFF}
+      @font-face{font-family:Prompt;font-weight:300;src:url(${base}fonts/Prompt-300.woff2) format('woff2');font-display:swap}
+      @font-face{font-family:Prompt;font-weight:400;src:url(${base}fonts/Prompt-400.woff2) format('woff2');font-display:swap}
+      @font-face{font-family:Prompt;font-weight:600;src:url(${base}fonts/Prompt-600.woff2) format('woff2');font-display:swap}`} />
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+      <a href={base} aria-label="Quindaya, inicio"><img src={base + 'img/logo.svg'} width="168" height="42" alt="Quindaya Specialty Coffee" /></a>
+      <nav aria-label="Principal">
+        {menu.map(([t, h, k]) => <a href={base + h} aria-current={activo === k ? 'page' : undefined}>{t}</a>)}
+      </nav>
+    </header>
+    <main id="contenido"><slot /></main>
+    <footer class="pie">
+      <div class="ancho">
+        <a class="pie-logo" href={base} aria-label="Quindaya, inicio">
+          <img src={base + 'img/simbolo.png'} width="72" height="72" alt="" loading="lazy" />
+          <img src={base + 'img/logo.svg'} width="168" height="42" alt="Quindaya Specialty Coffee" />
+        </a>
+        <div>
+          <h2>Quindaya</h2>
+          <a href={base + '#origenes'}>Orígenes</a>
+          <a href={base + 'quienes-somos-seleccionamos-los-mejores-cafes/'}>Quiénes somos</a>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <a href={`mailto:${marca.correo}`}>{marca.correo}</a>
+          <a href={marca.facebook}>Facebook</a>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <a href={base + 'aviso-legal/'}>Aviso legal</a>
+          <a href={base + 'politica-de-privacidad/'}>Política de privacidad</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
