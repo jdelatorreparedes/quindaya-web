@@ -1,0 +1,256 @@
+[
+  {
+    "id": "brasil",
+    "pais": "Brasil",
+    "continente": "América",
+    "nombre": "Cerrado Mineiro",
+    "slug": "cafe-de-especialidad-brasil",
+    "color": "#3ddc68",
+    "texto": "Lo cultivan las caficultoras del Programa Delas en la finca Monte Carmelo. Es un café equilibrado, de cuerpo pleno y baja acidez, con un perfil clásico y reconfortante.",
+    "ficha": {
+      "Región": "Cerrado Mineiro",
+      "Finca": "Monte Carmelo",
+      "Caficultor": "Programa Delas",
+      "Altitud": "800 – 1.200 m",
+      "Variedad": "Catuai, Mundo Novo",
+      "Proceso": "Natural",
+      "Puntuación": "83"
+    },
+    "notas": "Chocolate, avellanas y frutos secos"
+  },
+  {
+    "id": "colombia",
+    "pais": "Colombia",
+    "continente": "América",
+    "nombre": "Tolima-Planadas",
+    "slug": "cafe-especialidad-colombia",
+    "color": "#f5d327",
+    "texto": "Llega de la finca Las Garzas, en Planadas. El secado con la cereza completa intensifica su dulzura y deja una taza compleja y vivaz.",
+    "ficha": {
+      "Región": "Planadas, Tolima",
+      "Finca": "Las Garzas",
+      "Caficultor": "Azahar Coffee Company",
+      "Altitud": "1.700 – 2.000 m",
+      "Variedad": "Castillo, Caturra",
+      "Proceso": "Natural, en seco",
+      "Puntuación": "86,5"
+    },
+    "notas": "Piña a la parrilla, lima, violeta y balsámico"
+  },
+  {
+    "id": "ecuador",
+    "pais": "Ecuador",
+    "continente": "América",
+    "nombre": "Loja",
+    "slug": "cafe-de-especialidad-ecuador",
+    "color": "#d3e04d",
+    "texto": "El clima y la altura de Loja dan granos con personalidad propia. El proceso lavado deja una taza limpia y brillante, de cuerpo medio.",
+    "ficha": {
+      "Región": "Loja",
+      "Altitud": "1.600 – 1.750 m",
+      "Variedad": "Typica, Catuai, Bourbon",
+      "Proceso": "Lavado",
+      "Puntuación": "84"
+    },
+    "notas": "Naranja, vainilla y caramelo"
+  },
+  {
+    "id": "el-salvador",
+    "pais": "El Salvador",
+    "continente": "América",
+    "nombre": "Apeneca",
+    "slug": "cafe-de-especialidad-el-salvador",
+    "color": "#5cc4e6",
+    "texto": "Bourbon cultivado en los suelos volcánicos de Apeneca. El proceso natural potencia la fruta y le da un cuerpo aterciopelado. Es el café mejor puntuado de la colección.",
+    "ficha": {
+      "Región": "Apeneca",
+      "Variedad": "Bourbon",
+      "Proceso": "Natural",
+      "Puntuación": "91"
+    },
+    "notas": "Afrutado y dulce, con un final prolongado"
+  },
+  {
+    "id": "guatemala",
+    "pais": "Guatemala",
+    "continente": "América",
+    "nombre": "Huehuetenango",
+    "slug": "cafe-de-especialidad-guatemala",
+    "color": "#f0ac2b",
+    "texto": "Cristina Hernández Díaz lo cultiva en la finca Yulchen, entre las montañas de Huehuetenango. Un café de altura, complejo y armonioso.",
+    "ficha": {
+      "Región": "Huehuetenango",
+      "Finca": "Yulchen",
+      "Caficultora": "Cristina Hernández Díaz",
+      "Altitud": "1.700 – 1.740 m",
+      "Variedad": "Caturra, Catuai",
+      "Proceso": "Lavado"
+    },
+    "notas": "Frutos rojos, té de rosa, almendra, panela y chocolate"
+  },
+  {
+    "id": "mexico",
+    "pais": "México",
+    "continente": "América",
+    "nombre": "Chiapas Jaltenango",
+    "slug": "cafe-especialidad-mexico",
+    "color": "#7fd9b8",
+    "texto": "Es el trabajo compartido de varios caficultores de la Comunidad Café La Tribu, en Chiapas. Equilibrado y lleno de matices.",
+    "ficha": {
+      "Región": "Chiapas Jaltenango",
+      "Finca": "Comunidad Café La Tribu",
+      "Caficultor": "Varios",
+      "Altitud": "1.500 – 1.800 m",
+      "Variedad": "Bourbon, Caturra, Típica",
+      "Proceso": "Natural",
+      "Puntuación": "83,5"
+    },
+    "notas": "Naranja, chocolate negro, almendra y galleta herbal"
+  },
+  {
+    "id": "nicaragua",
+    "pais": "Nicaragua",
+    "continente": "América",
+    "nombre": "Jinotega",
+    "slug": "cafe-de-especialidad-nicaragua",
+    "color": "#f7b32d",
+    "texto": "Procede de la finca San Francisco, en una zona de clima fresco y suelos fértiles. El lavado resalta un perfil limpio, de acidez brillante y cuerpo sedoso.",
+    "ficha": {
+      "Región": "Jinotega",
+      "Finca": "San Francisco",
+      "Variedad": "Caturra Estrella, Catuai",
+      "Proceso": "Lavado",
+      "Puntuación": "85"
+    },
+    "notas": "Dulce y afrutado"
+  },
+  {
+    "id": "peru",
+    "pais": "Perú",
+    "continente": "América",
+    "nombre": "Cajamarca",
+    "slug": "cafe-de-especialidad-peru",
+    "color": "#c5a3e0",
+    "texto": "Norbil Pérez lo cultiva a 2.250 metros en la finca La Chirimoya. Un Bourbon amarillo vibrante y dulce, de los más altos de la colección.",
+    "ficha": {
+      "Región": "Sector El Campo, Cajamarca",
+      "Finca": "La Chirimoya",
+      "Caficultor": "Norbil Pérez",
+      "Altitud": "2.250 m",
+      "Variedad": "Bourbon amarillo",
+      "Proceso": "Lavado",
+      "Puntuación": "85,5"
+    },
+    "notas": "Caramelo de pera, naranja sanguina, plátano y mora"
+  },
+  {
+    "id": "burundi",
+    "pais": "Burundi",
+    "continente": "África",
+    "nombre": "Kayanza",
+    "slug": "cafe-de-especialidad-burundi",
+    "color": "#ec6fdc",
+    "texto": "Detrás de este café hay una asociación de mujeres caficultoras de la finca Matangó. Vibrante, muy aromático y de cuerpo sedoso.",
+    "ficha": {
+      "Región": "Kayanza",
+      "Finca": "Matangó",
+      "Caficultoras": "Asociación de mujeres",
+      "Altitud": "1.900 m",
+      "Variedad": "Bourbon",
+      "Proceso": "Lavado",
+      "Puntuación": "86,5"
+    },
+    "notas": "Mora, jazmín y melocotón"
+  },
+  {
+    "id": "congo",
+    "pais": "Congo",
+    "continente": "África",
+    "nombre": "North Kivu",
+    "slug": "cafe-de-especialidad-congo",
+    "color": "#a3aeea",
+    "texto": "Bourbon de las montañas volcánicas de North Kivu. El lavado realza su acidez brillante sobre un cuerpo medio y balanceado.",
+    "ficha": {
+      "Región": "North Kivu",
+      "Finca": "Varias",
+      "Altitud": "1.500 m",
+      "Variedad": "Bourbon",
+      "Proceso": "Lavado",
+      "Puntuación": "85"
+    },
+    "notas": "Frutos rojos, cítricos y chocolate amargo"
+  },
+  {
+    "id": "etiopia",
+    "pais": "Etiopía",
+    "continente": "África",
+    "nombre": "Yirgacheffe",
+    "slug": "cafe-de-especialidad-etiopia",
+    "color": "#f3a673",
+    "texto": "La Cooperativa Kebir cultiva variedades nativas a 2.200 metros de altitud. El lavado realza la limpieza y la viveza de una taza muy floral.",
+    "ficha": {
+      "Región": "Guji",
+      "Finca": "Estación de beneficio Sintayehu",
+      "Caficultor": "Cooperativa Kebir",
+      "Altitud": "2.200 m",
+      "Variedad": "Local Land Races",
+      "Proceso": "Lavado",
+      "Puntuación": "89,5"
+    },
+    "notas": "Té dulce de frutas de hueso, rosa mosqueta, albaricoque y cítricos"
+  },
+  {
+    "id": "kenia",
+    "pais": "Kenia",
+    "continente": "África",
+    "nombre": "Embu",
+    "slug": "cafe-de-especialidad-kenia",
+    "color": "#a9a6ee",
+    "texto": "Lo producen los pequeños agricultores de la cooperativa de Rutuma. Jugoso y efervescente, para quien busca una taza llena de energía.",
+    "ficha": {
+      "Región": "Nyeri County",
+      "Finca": "Cooperativa de agricultores de Rutuma",
+      "Caficultor": "Pequeños productores",
+      "Altitud": "1.200 – 2.300 m",
+      "Variedad": "Batian, Ruiru 11, SL28, SL34",
+      "Proceso": "Lavado",
+      "Puntuación": "87,75"
+    },
+    "notas": "Limón, toronja, uvas oscuras y té Darjeeling"
+  },
+  {
+    "id": "ruanda",
+    "pais": "Ruanda",
+    "continente": "África",
+    "nombre": "Nyamasheke",
+    "slug": "cafe-de-especialidad-ruanda",
+    "color": "#b2db90",
+    "texto": "Valentin Kamenyi lo cultiva y se procesa en la estación de lavado Gasharu Wimana. Un café elegante, de textura cremosa.",
+    "ficha": {
+      "Región": "Nyamasheke",
+      "Finca": "Estación de lavado Gasharu Wimana",
+      "Caficultor": "Valentin Kamenyi",
+      "Altitud": "1.600 – 2.100 m",
+      "Variedad": "Bourbon",
+      "Proceso": "Lavado"
+    },
+    "notas": "Pera, mora y miel"
+  },
+  {
+    "id": "indonesia",
+    "pais": "Indonesia",
+    "continente": "Asia",
+    "nombre": "Aceh Gayo",
+    "slug": "cafe-aceh-gayo-de-indonesia",
+    "color": "#f58a86",
+    "texto": "En Aceh central el grano se despulpa todavía húmedo, un método propio de Indonesia llamado giling basah. De ahí viene su sabor tan particular.",
+    "ficha": {
+      "Región": "Gayo, Aceh central",
+      "Altitud": "1.300 m",
+      "Variedad": "Tim Tim, Ateng",
+      "Proceso": "Wet hulled (giling basah)",
+      "Puntuación": "84"
+    },
+    "notas": "Chocolate, fruta, nuez y azúcar moreno"
+  }
+]
