@@ -124,10 +124,14 @@ a:hover { color: var(--verde); }
   .ficha dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .principios { grid-template-columns: minmax(0, 1fr); }
   .pie .ancho { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* Zonas de toque de al menos 44 px */
+  .pie a:not(.pie-logo) { padding: .55rem 0; }
+  .cabecera > a { padding: 2px 0; }
   .fila { width: 190%; margin-left: -45%; margin-bottom: -7vw; }
 }
 @media (max-width: 480px) {
   .cabecera { justify-content: center; }
+  .cabecera nav { gap: 1.6rem; }
   .origenes strong { font-size: 1.4rem; }
   .notas { font-size: .9rem; }
 }
