@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import Correo from '../../components/Correo.astro';
+import Ondas from '../../components/Ondas.astro';
+import cafes from '../../data/cafes.json';
+import { base } from '../../data/marca';
+export function getStaticPaths() {
+  return cafes.map((c, i) => ({
+    params: { slug: c.slug },
+    props: { c, otros: [1, 2, 3].map((n) => cafes[(i + n) % cafes.length]) },
+  }));
+}
+const { c, otros } = Astro.props;
+---
+<Base titulo={`Café ${c.nombre} de ${c.pais} | Quindaya`} descripcion={`Café de especialidad de ${c.pais}. Notas de cata: ${c.notas}.`} activo="origenes">
+  <article class="cafe" style={`--pais:${c.color}`}>
+    <div class="etiqueta">
+      <div class="ancho">
+        <img src={`${base}img/${c.id}.webp`} width="800" height="800" alt={`Bolsa de café Quindaya de ${c.pais}`} />
+        <div>
+          <h1>{c.pais}<span>{c.nombre}</span></h1>
+          <p class="cata">{c.notas}</p>
+          <p>{c.texto}</p>
+        </div>
+      </div>
+      <Ondas color={c.color} />
+    </div>
+    <div class="ficha ancho">
+      <h2>Qué debes saber</h2>
+      <dl>{Object.entries(c.ficha).map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+    </div>
+  </article>
+  <Correo titulo={`¿Quieres saber más del café de ${c.pais}?`} asunto={`Consulta sobre el café de ${c.pais}`} />
+  <section class="origenes ancho">
+    <h2 class="titulo">Otros orígenes</h2>
+    <ul class="tres">
+      {otros.map((o) => (
+        <li><a href={`${base}cafe-de-especialidad/${o.slug}/`}>
+          <img src={`${base}img/${o.id}-400.webp`} width="400" height="400" loading="lazy" alt="" />
+          <strong>{o.pais}</strong><span class="lugar">{o.nombre}</span><span class="notas">{o.notas}</span>
+        </a></li>
+      ))}
+    </ul>
+  </section>
+</Base>
