@@ -2,7 +2,6 @@
 // privacidad los toman de aquí.
 export const marca = {
   correo: 'info@quindaya.com',
-  facebook: 'https://www.facebook.com/quindayaspecialtycoffee',
   titular: 'Francisco Javier de la Torre Paredes',
 };
 export const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
