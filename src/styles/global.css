@@ -1,0 +1,134 @@
+/* Colores y tipografías de la web original de Quindaya */
+:root {
+  color-scheme: light;
+  --crema: #faf8f5;
+  --arena: #efeae1;
+  --granate: #991f42;
+  --amarillo: #fbcb1c;
+  --tinta: #252438;
+  --verde: #084532;
+  /* El signo «¿» de Formera está mal dibujado: sale en Prompt (ver Base.astro) */
+  --titulares: Formera, Prompt, 'Century Gothic', Futura, sans-serif;
+  --margen: clamp(1.25rem, 5vw, 4rem);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--crema); color: var(--tinta); font: 400 1rem/1.7 Prompt, system-ui, sans-serif; overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { font-family: var(--titulares); font-weight: 400; line-height: 1.12; margin: 0; text-wrap: balance; }
+p { margin: 0 0 1rem; text-wrap: pretty; }
+ul { list-style: none; margin: 0; padding: 0; }
+a { color: var(--granate); text-underline-offset: .2em; }
+a:hover { color: var(--verde); }
+:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 3px; box-shadow: 0 0 0 3px var(--tinta); }
+.ancho { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: var(--margen); }
+.titulo { color: var(--granate); font-size: clamp(2rem, 4.4vw, 3.25rem); }
+.saltar { position: absolute; left: -999px; }
+.saltar:focus { left: 1rem; top: 1rem; z-index: 9; background: #fff; padding: .5rem 1rem; }
+.boton { display: inline-block; background: var(--verde); color: var(--amarillo); padding: .75rem 1.5rem; text-decoration: none; }
+.boton:hover { background: var(--tinta); color: var(--amarillo); }
+
+/* Cabecera */
+.cabecera { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; padding: 1.1rem var(--margen); }
+.cabecera nav { display: flex; gap: clamp(1rem, 3vw, 2.5rem); }
+.cabecera nav a { color: var(--tinta); text-decoration: none; padding: .6rem 0; }
+.cabecera nav a:hover, .cabecera nav [aria-current] { color: var(--granate); }
+
+/* Portada */
+.portada { background: var(--verde); color: var(--crema); text-align: center; padding: clamp(3rem, 7vw, 5.5rem) 0 0; overflow: hidden; }
+.portada h1 { color: var(--amarillo); font-size: clamp(2.9rem, 8.6vw, 7.5rem); line-height: 1; padding-inline: var(--margen); }
+.portada p { max-width: 40rem; margin: 1.4rem auto 0; padding-inline: var(--margen); font-size: clamp(1.05rem, 1.5vw, 1.25rem); }
+.fila { display: flex; justify-content: center; align-items: flex-end; margin: clamp(2rem, 4vw, 3rem) auto -4vw; width: 112%; margin-left: -6%; }
+.fila a { flex: 0 0 23.5%; margin-inline: -1.8%; position: relative; }
+.fila a:nth-child(3) { flex-basis: 29%; z-index: 3; }
+.fila a:nth-child(2), .fila a:nth-child(4) { flex-basis: 26%; z-index: 2; }
+
+/* Orígenes */
+.origenes { padding-block: clamp(3.5rem, 8vw, 6.5rem) clamp(2.5rem, 6vw, 5rem); }
+.continente { margin-top: clamp(2.25rem, 5vw, 3.5rem); }
+.continente h3 { font-size: 1.75rem; padding-bottom: .7rem; border-bottom: 1px solid var(--tinta); }
+.origenes ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5rem 1.5rem; margin-top: 2rem; }
+.origenes ul.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.origenes li a { display: block; color: var(--tinta); text-decoration: none; }
+.origenes li img { width: 100%; }
+.origenes strong { display: block; font: 400 1.7rem/1.15 var(--titulares); color: var(--granate); margin-top: .4rem; }
+.origenes li a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; }
+.lugar, .notas { display: block; }
+.notas { font-weight: 300; line-height: 1.5; margin-top: .3rem; }
+
+@media (min-width: 1000px) {
+  /* África (5) y Asia (1) comparten fila */
+  .mapa { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: 1.5rem; }
+  .continente { grid-column: span 5; }
+  .origenes .continente ul { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .continente.america { grid-column: 1 / -1; }
+  .origenes .continente.america ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .continente:last-child { grid-column: span 1; }
+  .origenes .continente:last-child ul { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Fotografía a sangre */
+.foto img { width: 100%; height: clamp(240px, 35vw, 620px); object-fit: cover; }
+
+/* Principios */
+.principios { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 5vw, 4rem); padding-block: clamp(3rem, 6vw, 5rem); }
+.principios h2 { color: var(--granate); font-size: clamp(1.5rem, 2.4vw, 2rem); margin-bottom: .6rem; }
+.principios p { margin: 0; }
+
+/* Llamada a escribir */
+.correo { background: var(--verde); color: var(--crema); padding-block: clamp(3rem, 7vw, 5.5rem); }
+.correo h2 { font-size: clamp(1.9rem, 4vw, 3rem); }
+.correo p { max-width: 38rem; margin: 1rem 0 1.8rem; }
+.direccion { font: 400 clamp(1.75rem, 6vw, 4.25rem)/1.15 var(--titulares); text-decoration-thickness: 2px; overflow-wrap: anywhere; }
+.correo .direccion { color: var(--amarillo); }
+.correo .direccion:hover { color: #fff; }
+
+/* Página de cada café: los colores de su etiqueta */
+.etiqueta { background: #1b1a1d; color: var(--crema); overflow: hidden; }
+.etiqueta .ancho { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 5rem); align-items: center; padding-top: clamp(2rem, 4vw, 3.5rem); }
+.etiqueta h1 { font-size: clamp(3.2rem, 8vw, 6.75rem); line-height: .95; }
+.etiqueta h1 span { display: block; font-size: clamp(1.35rem, 2.4vw, 2rem); line-height: 1.2; margin-top: .9rem; }
+.cata { font: 400 clamp(1.35rem, 2.3vw, 1.85rem)/1.3 var(--titulares); color: var(--pais); margin: 1.8rem 0 1.2rem; }
+.ondas { display: block; width: 100%; height: clamp(90px, 13vw, 170px); margin-top: -1rem; }
+.ficha { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.ficha h2 { color: var(--granate); font-size: clamp(1.7rem, 3vw, 2.4rem); }
+.ficha dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.8rem 2rem; margin: 1.8rem 0 0; }
+.ficha dt { font-weight: 600; }
+.ficha dd { margin: 0; font-weight: 300; }
+
+/* Nosotros, contacto y textos legales */
+.dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 6vw, 5rem); align-items: center; padding-block: clamp(3rem, 7vw, 6rem); }
+.dos .titulo { margin-bottom: 1.4rem; font-size: clamp(1.9rem, 3.6vw, 2.75rem); }
+.banda { background: var(--arena); }
+.contacto { padding-block: clamp(3rem, 7vw, 6rem); }
+.contacto p { max-width: 38rem; margin: 1.4rem 0; }
+.legal { max-width: 860px; padding-block: clamp(2.5rem, 6vw, 5rem); }
+.legal h2 { font-size: 1.5rem; margin: 2.2rem 0 .7rem; }
+.legal li { padding-block: .15rem; }
+
+/* Pie */
+.pie { padding-block: clamp(2.5rem, 5vw, 4rem); }
+.pie .ancho { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 2rem; }
+.pie h2 { color: var(--granate); font: 400 1.05rem/1.4 Prompt, sans-serif; margin-bottom: .4rem; }
+.pie a { display: block; color: var(--tinta); text-decoration: none; padding: .3rem 0; }
+.pie a:hover { color: var(--granate); text-decoration: underline; }
+.pie-logo { width: max-content; }
+.pie-logo img:first-child { margin: 0 auto .4rem; }
+
+@media (max-width: 860px) {
+  .origenes ul, .origenes ul.tres { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; }
+  .origenes ul.tres li:last-child { display: none; }
+  .etiqueta .ancho, .dos { grid-template-columns: minmax(0, 1fr); }
+  .etiqueta .ancho > img { width: min(100%, 420px); margin-inline: auto; }
+  .ondas { margin-top: 1rem; }
+  .ficha dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .principios { grid-template-columns: minmax(0, 1fr); }
+  .pie .ancho { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fila { width: 190%; margin-left: -45%; margin-bottom: -7vw; }
+}
+@media (max-width: 480px) {
+  .cabecera { justify-content: center; }
+  .origenes strong { font-size: 1.4rem; }
+  .notas { font-size: .9rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
