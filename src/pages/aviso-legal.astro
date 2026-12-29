@@ -2,11 +2,11 @@
 import Base from '../layouts/Base.astro';
 import { marca } from '../data/marca';
 ---
-<Base titulo="Aviso legal | Quindaya" descripcion="Titular y condiciones de uso de quindaya.com." indexar={false}>
+<Base titulo="Aviso legal | Quindaya" descripcion="Titular y condiciones de uso de esta web." indexar={false}>
   <section class="legal ancho">
     <h1 class="titulo">Aviso legal</h1>
     <h2>Titular</h2>
-    <p>quindaya.com es una web informativa, sin actividad comercial. Estos son los datos de su titular:</p>
+    <p>Esta web es informativa y no tiene actividad comercial. Estos son los datos de su titular:</p>
     <ul>
       <li>Titular: {marca.titular}</li>
       <li>Correo electrónico: <a href={`mailto:${marca.correo}`}>{marca.correo}</a></li>
