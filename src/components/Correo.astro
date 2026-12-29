@@ -1,0 +1,11 @@
+---
+import { marca } from '../data/marca';
+const { titulo = '¿Te interesa alguno de nuestros cafés?', asunto = 'Consulta sobre el café Quindaya' } = Astro.props;
+---
+<section class="correo">
+  <div class="ancho">
+    <h2>{titulo}</h2>
+    <p>Quindaya ya no tiene tienda online. Si quieres información sobre un café o sobre la marca, escríbenos.</p>
+    <a class="direccion" href={`mailto:${marca.correo}?subject=${encodeURIComponent(asunto)}`}>{marca.correo}</a>
+  </div>
+</section>

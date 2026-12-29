@@ -1,0 +1,16 @@
+---
+// Las líneas onduladas de la etiqueta de las bolsas, en el color de cada país.
+const { color = 'currentColor' } = Astro.props;
+const lineas = Array.from({ length: 9 }, (_, i) => {
+  const d = [];
+  for (let x = 0; x <= 1200; x += 20) {
+    const t = x / 1200;
+    const y = 70 + Math.sin(t * 6.3 + i * 0.22) * (34 - i * 3) + Math.sin(t * 11 + i * 0.35) * (5 + i * 1.6);
+    d.push(`${x ? 'L' : 'M'}${x} ${y.toFixed(1)}`);
+  }
+  return d.join('');
+});
+---
+<svg class="ondas" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke={color}>
+  {lineas.map((d, i) => <path d={d} opacity={0.95 - i * 0.08} vector-effect="non-scaling-stroke" />)}
+</svg>
