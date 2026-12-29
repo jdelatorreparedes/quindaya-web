@@ -6,14 +6,14 @@ Web de presentación de Quindaya, hecha con [Astro](https://astro.build). Genera
 
 | Qué | Archivo |
 |---|---|
-| Correo, titular, NIF y domicilio | `src/data/marca.ts` |
+| Correo y titular | `src/data/marca.ts` |
 | Cafés: textos, ficha y notas de cata | `src/data/cafes.json` |
 | Portada, Nosotros, Contacto y textos legales | `src/pages/` |
 | Colores y tipografías | `src/styles/global.css` |
 | Imágenes | `public/img/` |
 | Direcciones de la antigua tienda | `src/redirecciones.mjs` |
 
-Al disolver Escotogo, S.L., cambia el titular en `src/data/marca.ts`. El aviso legal y la política de privacidad se actualizan solos.
+El aviso legal y la política de privacidad toman el titular de `src/data/marca.ts`.
 
 ## Verla en tu ordenador
 
